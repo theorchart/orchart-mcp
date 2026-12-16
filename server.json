@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theorchart/orchart",
+  "title": "The Orchart — Stock Expectations & Portfolio Look-Through",
+  "description": "Free remote MCP server for AI agents analyzing stocks and portfolios: plain-English implied cash-flow growth (Reverse DCF), 5-year FCF payback hurdles, real sub-sector peers, value-chain bottlenecks, and 10-K revenue-segment look-through across 1,400+ companies.",
+  "websiteUrl": "https://theorchart.com",
+  "repository": {
+    "url": "https://github.com/theorchart/orchart-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://theorchart.com/mcp"
+    }
+  ]
+}
